@@ -5,7 +5,7 @@ I am writing some interesting stuff, see my pinned repository for details :)
 Sometimes contribute to the [WinGet Package Community](https://github.com/microsoft/winget-pkgs).
 
 Loves traveling and photography.  
-As well as some hobbies that might be a bit niche: [Rhythm games](https://baike.baidu.com/item/音乐游戏/906300), [public transportation](https://www.zhihu.com/question/2020412853006386723), listening to [FM/AM radio](https://duckduckstudio.github.io/Articles/如何怎样/radio.html).  
+As well as some hobbies that might be a bit niche: [Rhythm games](https://baike.baidu.com/item/音乐游戏/906300), [public transportation](https://www.zhihu.com/question/2020412853006386723), listening to [FM/AM radio](https://duckduckstudio.github.io/Articles/信息速查/radio.html).  
 
 <div id="header">
   <img src="https://komarev.com/ghpvc/?username=DuckDuckStudio&style=for-the-badge&color=blue" alt="Visit Count"/>
